@@ -1,0 +1,137 @@
+{
+  "mapping_note": "Provisional mapping by archive order only. First six clips are assigned in the same order as dashboard scenario buttons: flood, landslide, heavy-rainfall, cyclone, heatwave, forest-fire. Seventh clip is retained as extra-clip; its spoken purpose has not been verified. Please review playback before relying on the mapping.",
+  "languages": {
+    "ah": [
+      {
+        "scenario": "flood",
+        "source_file": "PTT-20261222-WA0002.opus",
+        "playback_file": "flood.mp3",
+        "duration_seconds": 17.5
+      },
+      {
+        "scenario": "landslide",
+        "source_file": "PTT-20261222-WA0003.opus",
+        "playback_file": "landslide.mp3",
+        "duration_seconds": 16.82
+      },
+      {
+        "scenario": "heavy-rainfall",
+        "source_file": "PTT-20261222-WA0004.opus",
+        "playback_file": "heavy-rainfall.mp3",
+        "duration_seconds": 18.24
+      },
+      {
+        "scenario": "cyclone",
+        "source_file": "PTT-20261222-WA0006.opus",
+        "playback_file": "cyclone.mp3",
+        "duration_seconds": 15.98
+      },
+      {
+        "scenario": "heatwave",
+        "source_file": "PTT-20261222-WA0007.opus",
+        "playback_file": "heatwave.mp3",
+        "duration_seconds": 18.26
+      },
+      {
+        "scenario": "forest-fire",
+        "source_file": "PTT-20261222-WA0008.opus",
+        "playback_file": "forest-fire.mp3",
+        "duration_seconds": 15.38
+      },
+      {
+        "scenario": "extra-clip",
+        "source_file": "PTT-20261222-WA0009.opus",
+        "playback_file": "extra-clip.mp3",
+        "duration_seconds": 6.86
+      }
+    ],
+    "mal": [
+      {
+        "scenario": "flood",
+        "source_file": "PTT-20261222-WA0010.opus",
+        "playback_file": "flood.mp3",
+        "duration_seconds": 17.86
+      },
+      {
+        "scenario": "landslide",
+        "source_file": "PTT-20261222-WA0011.opus",
+        "playback_file": "landslide.mp3",
+        "duration_seconds": 17.38
+      },
+      {
+        "scenario": "heavy-rainfall",
+        "source_file": "PTT-20261222-WA0012.opus",
+        "playback_file": "heavy-rainfall.mp3",
+        "duration_seconds": 17.06
+      },
+      {
+        "scenario": "cyclone",
+        "source_file": "PTT-20261222-WA0013.opus",
+        "playback_file": "cyclone.mp3",
+        "duration_seconds": 14.62
+      },
+      {
+        "scenario": "heatwave",
+        "source_file": "PTT-20261222-WA0014.opus",
+        "playback_file": "heatwave.mp3",
+        "duration_seconds": 14.83
+      },
+      {
+        "scenario": "forest-fire",
+        "source_file": "PTT-20261222-WA0015.opus",
+        "playback_file": "forest-fire.mp3",
+        "duration_seconds": 14.42
+      },
+      {
+        "scenario": "extra-clip",
+        "source_file": "PTT-20261222-WA0016.opus",
+        "playback_file": "extra-clip.mp3",
+        "duration_seconds": 6.38
+      }
+    ],
+    "mr": [
+      {
+        "scenario": "flood",
+        "source_file": "PTT-20261222-WA0017.opus",
+        "playback_file": "flood.mp3",
+        "duration_seconds": 15.98
+      },
+      {
+        "scenario": "landslide",
+        "source_file": "PTT-20261222-WA0018.opus",
+        "playback_file": "landslide.mp3",
+        "duration_seconds": 16.37
+      },
+      {
+        "scenario": "heavy-rainfall",
+        "source_file": "PTT-20261222-WA0019.opus",
+        "playback_file": "heavy-rainfall.mp3",
+        "duration_seconds": 17.66
+      },
+      {
+        "scenario": "cyclone",
+        "source_file": "PTT-20261222-WA0020.opus",
+        "playback_file": "cyclone.mp3",
+        "duration_seconds": 15.91
+      },
+      {
+        "scenario": "heatwave",
+        "source_file": "PTT-20261222-WA0021.opus",
+        "playback_file": "heatwave.mp3",
+        "duration_seconds": 15.48
+      },
+      {
+        "scenario": "forest-fire",
+        "source_file": "PTT-20261222-WA0022.opus",
+        "playback_file": "forest-fire.mp3",
+        "duration_seconds": 14.21
+      },
+      {
+        "scenario": "extra-clip",
+        "source_file": "PTT-20261222-WA0023.opus",
+        "playback_file": "extra-clip.mp3",
+        "duration_seconds": 5.95
+      }
+    ]
+  }
+}
